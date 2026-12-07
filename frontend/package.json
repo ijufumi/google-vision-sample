@@ -29,7 +29,7 @@
     "react-konva": "^18.2.10",
     "react-loader-spinner": "^6.1.6",
     "react-router": "^6.30.4",
-    "react-router-dom": "^6.30.3",
+    "react-router-dom": "^6.30.6",
     "use-image": "^1.1.1"
   },
   "scripts": {
